@@ -4,7 +4,7 @@
 
 Previously Returnmark. Current builds use `com.tiniflegar.fumipoka`. Devices running the legacy `com.aistudio.returnmark.rmk20` package install this build separately. Export a full JSON backup in the legacy app, then import it in Fumipoka to transfer supported records.
 
-**Production status: BLOCKED.** This repository contains source and review materials. No Android/Play release is implied. Branding clearance, owner signing identity, Console/health declarations and broader stability, physical-device, minimum-API and accessibility checks remain open.
+**Play status (2 December 2026).** Version 2.0.0 (code 2) is available on the closed Alpha track for `com.tiniflegar.fumipoka`. Play Console shows one opted-in tester. Production access requires at least 12 testers opted in for 14 days. The local candidate's upload-key acceptance and physical-device upgrade are still unverified.
 
 ## Review
 
