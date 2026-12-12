@@ -1,4 +1,14 @@
-# Fumipoka — provisional Kissaten edition
+# Fumipoka
+
+An Android focus timer in the Kissaten family with local state and focus recovery.
+
+[Screenshots](verification/GALLERY.html) · [Build guide](#build-locally) · [FlegarDev portfolio](https://flegardev-portfolio.vercel.app/)
+
+## Project status
+
+The public branch documents the provisional release checkpoint. A later Play Console version can differ from this source. Treat store publication and physical-device verification as separate from the repository’s emulator evidence.
+
+Source entry points are organized in `app`, `verification`. See [security reporting](SECURITY.md) for sensitive findings.
 
 **13 November release preparation:** [current readiness, checks and owner actions](play-launch/RELEASE_READINESS.md). [Public privacy policy](https://hydronudge-privacy.vercel.app/fumipoka/). Production remains blocked; the older verification figures below describe the earlier source checkpoint.
 
